@@ -1,0 +1,12 @@
+# Loader patch for the conversation recycle bin bundle.
+# `retentionDays: 7` is the requested policy: a trashed conversation stays
+# restorable for seven days, then the sweep permanently deletes it.
+- insert:
+    - id: conversation-recycle-bin
+      name: 'dsh-conversation-recycle-bin'
+      config:
+        retentionDays: 7
+        sweepIntervalMinutes: 30
+        purgeOnStartup: true
+        purgeProjectionCache: true
+        trashRoot: null

@@ -1,0 +1,60 @@
+{
+  "name": "dsh-conversation-recycle-bin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Delete local DSH conversations into a 7-day recycle bin, with restore and automatic permanent deletion.",
+  "license": "MIT",
+  "author": "xsfnb",
+  "homepage": "https://github.com/xsfnb/dsh-conversation-recycle-bin#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xsfnb/dsh-conversation-recycle-bin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xsfnb/dsh-conversation-recycle-bin/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "deepseek-harness",
+    "recycle-bin",
+    "trash",
+    "session-management"
+  ],
+  "scripts": {
+    "test": "node tests/engine.smoke.mjs && node tests/client.smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "docs/preview.svg",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Normalize text files to LF in the repository; Windows checkouts keep LF too,
+# which is what the Node tests expect.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary

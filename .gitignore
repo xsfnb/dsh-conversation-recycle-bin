@@ -1,0 +1,21 @@
+# Logs and local scratch files
+*.log
+npm-debug.log*
+
+# Installed dependencies (this bundle has none, but clones may add them)
+node_modules/
+pnpm-lock.yaml
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor state
+.vscode/
+.idea/
+*.swp
+
+# A clone that has been installed into a profile by linking sees a manifest
+# backup only after a corrupt-manifest recovery; never commit that.
+manifest.json.bak-*

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <mask id="crb-icon-cutouts" maskUnits="userSpaceOnUse" x="-6" y="-6" width="48" height="48">
+      <rect x="-6" y="-6" width="48" height="48" fill="#ffffff"/>
+      <rect x="14.2" y="17.8" width="7.6" height="4.8" rx="1.7" fill="#000000"/>
+      <path d="M15.9 22.3 15.2 24.9 18.5 22.8Z" fill="#000000"/>
+      <circle cx="25.4" cy="26.2" r="4.1" fill="none" stroke="#000000" stroke-width="1"/>
+      <path d="M25.4 26.2V23.8M25.4 26.2 24.3 28" fill="none" stroke="#000000" stroke-width="1.1" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g transform="translate(-0.9 -0.5)">
+    <g mask="url(#crb-icon-cutouts)" fill="#247bbf">
+      <rect x="15.4" y="7.2" width="5.2" height="2" rx="1"/>
+      <rect x="8.8" y="10.4" width="18.4" height="2.2" rx="1.1"/>
+      <path d="M10.4 13.8H25.6L24.3 27.8Q24.15 29.2 22.7 29.2H13.3Q11.85 29.2 11.7 27.8Z"/>
+      <circle cx="25.4" cy="26.2" r="3.6"/>
+    </g>
+  </g>
+</svg>

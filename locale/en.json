@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation recycle bin",
+    "description": "Deletes local conversations into a recycle bin instead of dropping them. Click the trash button on the hover strip at the end of a conversation row to move it into the bin; restore it, delete it permanently now, or empty the bin under Settings → Conversation recycle bin. Trashed conversations stay restorable for 7 days and are then permanently deleted automatically. The plugin only moves the conversation directory under ~/.dsh/sessions and keeps a manifest beside it; it never reads conversation content. A conversation that is running is refused. Turning the plugin off leaves trashed conversations on disk but no longer lists them; move them back into the sessions folder to recover them manually.",
+    "detail": "docs/DETAIL.md"
+  }
+}
