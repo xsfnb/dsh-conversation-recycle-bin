@@ -1,5 +1,6 @@
 # DSH Conversation Recycle Bin
 
+[![CI](https://github.com/xsfnb/dsh-conversation-recycle-bin/actions/workflows/ci.yml/badge.svg)](https://github.com/xsfnb/dsh-conversation-recycle-bin/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-247bbf.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-%E2%89%A5%200.2.0--0-2f6f4f.svg)](#compatibility)
 
